@@ -1,9 +1,9 @@
 cask "tibotattle" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.1.34"
-  sha256 arm:   "ac74fa089ace84bb4592f581f19d0ed1f653aa4c8f948bb2d203fdc2055e4be6",
-         intel: "cfa06c41281ec8fd0fc585bd5f35de037633a4888a84c4c3339481ce867e4fa2"
+  version "0.1.36"
+  sha256 arm:   "32582f217b3aedd1299de7398c32cbb477ce190d4cdd31afd92ace72e1c37657",
+         intel: "7156d979f2e4b8a9c7a1db3963925331d0dc15410585c72e7c9050de290ba903"
 
   url "https://github.com/adamallcock/tibotattle/releases/download/v#{version}/TiboTattle-#{version}-mac-#{arch}.dmg"
   name "TiboTattle"
